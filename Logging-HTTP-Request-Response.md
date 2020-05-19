@@ -1,6 +1,6 @@
 # Logging HTTP Request/Response
 
-## Motivation
+## Motivation (Why we made it)
 
 For integration test, we need the communication log between tested application and mock server in order to review the failed test cases or just save as evidence.
 
@@ -198,6 +198,6 @@ func (this Target) BuildFlags() Flags {
 }
 ```
 
-## Test
+## Test (How to test it)
 
 We run all test cases in Hoverfly project so that the compatibility is guaranteed when flag `-log-http` is not used. Then we add `ft_log_http_test.go` to test that making GET/POST request to hoverfly simulation server will write HTTP messages into logs.
