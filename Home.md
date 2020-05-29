@@ -1,1 +1,0 @@
-This wiki stores draft PRs.
