@@ -1,6 +1,6 @@
 # XML Partial Matcher
 
-## Motivation
+## Motivation (Why we made it)
 
 When mocking HTTP request with XML body, a matcher support partial matching is needed if we want to ignore some data like timestamp, or to match an auto generated string with a fixed pattern.
 
@@ -491,6 +491,7 @@ var Matchers = map[string]MatcherFunc{
 }
 ```
 
-## Test
+## Test (How to test it)
 
-For `xml_partial_match.go`, more than one hundred unit test cases are added in `xml_partial_match_test.go`. The test cases cover all input patterns for each function as possible.
+For `xml_partial_match.go`, more than one hundred unit test cases are added in `xml_partial_match_test.go`. Those test cases cover all input patterns for each function as possible.
+In file `ft_simulation_matching_test.go`, we add test cases to make sure the matcher working properly in a simulation file.
