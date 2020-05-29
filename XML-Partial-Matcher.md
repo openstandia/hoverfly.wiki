@@ -18,8 +18,8 @@ We add a matcher called `xmlpartial`, who can define the expected XML data with 
 
 ```json
 {
-    "matcher": "xmlpartial"
-    "value": "<xml><item>123<item><item>{{regex:^[A-Z]\\d{5}$}}</item><item>{{ignore}}</item></xml>"
+    "matcher" : "xmlpartial",
+    "value" : "<xml><item>123<item><item>{{regex:^[A-Z]\\d{5}$}}</item><item>{{ignore}}</item></xml>"
 }
 ```
 
